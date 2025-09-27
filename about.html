@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Fatima Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Fatima AL_Absi</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="resume.html">Resume</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Log In</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+        <button id="toggleMode">🌙</button>
+    </header>
+
+    <div class="container">
+        <h1>About Me</h1>
+        <p>
+            I am Fatom, a designer and developer of websites that are passionate about technology and creativity.
+            I love working on new projects and learning modern technologies, as well as Arabic calligraphy.
+            I aspire to travel to study well. Here you will learn about my skills and experiences in detail.
+        </p>
+
+        <!-- Interests Section -->
+        <section class="interests">
+            <h2>My Interests</h2>
+            <div class="buttons">
+                <button data-interest="programming">Programming</button>
+                <button data-interest="photography">Photography</button>
+                <button data-interest="reading">Reading</button>
+                <button data-interest="travel">Travel</button>
+                <button data-interest="calligraphy">Calligraphy</button>
+            </div>
+            <p id="interest-description">Click on an interest to learn more about it.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2025</p>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button id="topButton" style="display:none;position:fixed;bottom:20px;right:20px;z-index:1000;">⬆️</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
